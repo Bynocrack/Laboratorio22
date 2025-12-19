@@ -1,5 +1,4 @@
 from wsgiref.simple_server import make_server
-import json
 
 def app(environ, start_response):
     path = environ["PATH_INFO"]
